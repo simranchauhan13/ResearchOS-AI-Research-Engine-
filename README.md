@@ -66,7 +66,7 @@ part_4/
 
 ```bash
 git clone YOUR_GITHUB_REPOSITORY_URL
-cd part_4
+cd folder_name
 ```
 
 ### 2. Create a virtual environment
@@ -132,3 +132,9 @@ The application will open in your browser.
 ---
 
 **ResearchOS — Turning research questions into structured insights.**
+
+<img width="1353" height="628" alt="Screenshot 2026-12-20 203552" src="https://github.com/user-attachments/assets/423d8b1d-e6e3-405c-a3fa-464d81672bcf" />
+<img width="1334" height="609" alt="Screenshot 2026-12-20 203834" src="https://github.com/user-attachments/assets/473c70f8-b488-4f79-8e12-dfc414051c00" />
+<img width="968" height="572" alt="Screenshot 2026-12-20 203608" src="https://github.com/user-attachments/assets/498583fb-7037-4e2f-baa9-7e740f8d22a6" />
+
+
